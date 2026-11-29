@@ -1,0 +1,42 @@
+# BroadVoice - by oiVoid | Cor principal: azul claro (#4FC3F7)
+prefix: "<gradient:#4FC3F7:#B3E5FC><bold>BroadVoice</bold></gradient> <dark_gray>» <gray>"
+
+# Raio (blocos) em que o NPC é ouvido quando controlado sem o modo global
+npc-radius: 48
+
+messages:
+  no-permission: "<red>Você não tem permissão para isso."
+  op-only: "<red>Apenas operadores (OP) podem setar ou remover NPCs."
+  player-only: "<red>Apenas jogadores podem usar isso."
+  no-voice: "<red>Seu Simple Voice Chat não está conectado. Instale/ative o mod e reconecte."
+  player-not-found: "<red>Jogador não encontrado."
+  on: "<#4FC3F7>Broadcast ativado<gray>: todos os jogadores ouvem sua voz agora."
+  off: "<gray>Broadcast <red>desativado<gray>."
+  bar-broadcast: "<#4FC3F7>🔊 <white>Transmitindo para todos <dark_gray>- <gray>/broadvoice para parar"
+  bar-npc: "<#4FC3F7>🎭 <white>Controlando NPC <#81D4FA>{npc} <dark_gray>- <gray>/broadvoice npc parar"
+  npc-set: "<#4FC3F7>{player}<gray> agora é um <white>NPC<gray>."
+  npc-already: "<red>{player} já é um NPC."
+  npc-removed: "<#4FC3F7>{player}<gray> não é mais um NPC."
+  npc-not: "<red>{player} não é um NPC."
+  npc-list-header: "<gray>NPCs (<#4FC3F7>{total}</#4FC3F7>):"
+  npc-list-entry: "<dark_gray>▪ <white>{player} <dark_gray>- {status}"
+  npc-list-empty: "<red>Nenhum NPC definido."
+  status-online: "<green>online"
+  status-offline: "<red>offline"
+  control-start: "<gray>Você está controlando o NPC <#4FC3F7>{npc}</#4FC3F7> <dark_gray>(<white>{modo}</white>)<gray>. Sua voz sai por ele."
+  control-stop: "<gray>Você parou de controlar o NPC."
+  control-none: "<red>Você não está controlando nenhum NPC."
+  control-self: "<red>Você não pode controlar a si mesmo."
+  control-offline: "<red>Esse NPC não está online."
+  control-ended: "<yellow>O NPC saiu do servidor. Controle encerrado."
+  mode-global: "global"
+  mode-radius: "raio de {raio} blocos"
+  reloaded: "<gray>Configurações recarregadas."
+  help:
+    - "<gradient:#4FC3F7:#B3E5FC><bold>BroadVoice</bold></gradient> <dark_gray>- <gray>by oiVoid"
+    - "<#4FC3F7>/broadvoice [on|off] <dark_gray>- <gray>Todos ouvem sua voz"
+    - "<#4FC3F7>/broadvoice npc controlar <npc> [global] <dark_gray>- <gray>Sua voz sai pelo NPC"
+    - "<#4FC3F7>/broadvoice npc parar"
+    - "<#4FC3F7>/broadvoice npc list"
+    - "<#4FC3F7>/broadvoice npc set <jogador> <dark_gray>- <gray>Só OP"
+    - "<#4FC3F7>/broadvoice npc remove <jogador> <dark_gray>- <gray>Só OP"

@@ -1,0 +1,18 @@
+name: BroadVoice
+main: dev.oivoid.broadvoice.BroadVoice
+version: 1.0.0
+api-version: '1.21'
+author: oiVoid
+description: Broadcast de voz global e controle de NPCs via Simple Voice Chat.
+depend: [voicechat]
+commands:
+  broadvoice:
+    description: Broadcast de voz e NPCs
+    aliases: [bv, broadcastvoice]
+permissions:
+  broadvoice.use:
+    description: Usar /broadvoice (voz para todos)
+    default: op
+  broadvoice.npc.control:
+    description: Controlar NPCs (não permite setar NPC; isso é só para OP)
+    default: op
